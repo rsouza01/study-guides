@@ -60,7 +60,7 @@ Legend. **Do** refers to this file's *Derive from scratch* (D1 to D5) and *Bare-
 | Topic | Read | Do | Book problems |
 | --- | --- | --- | --- |
 | Taylor series in several variables | Boas 4.2 (power series in two variables) | skip-test item 5 | Boas 4.2: expand a function of two variables to second order |
-| Exact differentials | Boas 4.3 (p. 193, total differentials). You already did Stewart 16.3 in the EM prelude: the test is $P_y=Q_x$ | none | none |
+| Exact differentials | Stewart 16.3 first and Boas 4.3 (p. 193, total differentials). You already did Stewart 16.3 in the EM prelude: the test is $P_y=Q_x$ | none | none |
 | Stationary points and the second-derivative test | Boas 4.8 (p. 211), maximum and minimum problems | Block B exercise 3, in `01_block_b_check_exercises.md` | Boas 4.8: find and classify the stationary points of a two-variable function |
 
 ### Block C: Lagrange multipliers
