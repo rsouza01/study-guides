@@ -27,3 +27,23 @@
 * Lesson: this is not a Maclaurin series. The expansion point is (1,0), so h = x-1 and k = y, and the derivatives are evaluated at (1,0). In a Maclaurin series h = x and k = y, which is why the two are easy to mix up.
 * Concept: a stationary point has zero gradient, so the first-order terms vanish. The second-derivative matrix then decides whether it is a minimum, maximum or saddle (Module 06 uses this for small oscillations).
 * Next: finish exercise 3 with the matrix of second derivatives and its eigenvalues. Then Block B exercises 4 to 6 (exact differentials).
+
+## 29-11-2026 (Sunday evening, session ended after midnight)
+
+**Module 01, Block B: exact differentials**
+
+- Reviewed the geometric meaning of the differential: $`dy = y'\,dx`$ is the rise along the tangent line, which is just $`y-y_0=m(x-x_0)`$ rewritten as $`\Delta y = m\,\Delta x`$. No limit is needed on the tangent itself. The difference from $`\Delta y`$ along the curve is of higher order. For two variables the tangent line becomes the tangent plane, giving $`dz=\partial_x z\,dx+\partial_y z\,dy`$.
+- Definition: $`P\,dx+Q\,dy`$ is exact if there is an $`f`$ with $`\partial_x f=P`$ and $`\partial_y f=Q`$. Test: $`\partial_y P=\partial_x Q`$, which follows from equality of mixed partials. On a region without holes the converse also holds.
+- Source decision: Boas 4.3 has no clear definition of exact differentials. Use Stewart 16.3 as the main source, with Boas 4.3 as a second one for the thermodynamics-style examples (exercise 6). Block B table fixed in my local copy.
+- Exact differential $`\Leftrightarrow`$ conservative field $`\mathbf F=\nabla f`$. Same object, different language.
+
+**Exercises**
+
+- Exercise 4 done: exact, and $`f(x,y)=e^{xy}+x^2+y^3+k`$. Method: integrate $`P`$ in $`x`$, add $`g(y)`$, fix $`g`$ from $`Q`$.
+- Exercises 5 and 6 are next. Exercise 5 has a non-exact expression that becomes exact after multiplying by a factor.
+- To redo formally: state the domain ($`\mathbb R^2`$, no holes), and verify the final $`f`$ by differentiating.
+
+**Other**
+
+- Axler's *Linear Algebra Done Right* is a long-term goal, after the physics core. Determinants as signed volume scaling is something to test myself with $`2\times2`$ matrices and with the rotation matrix in E11.
+- Lesson: a basic fact can hide behind notation after years away (slope as rise over run).
