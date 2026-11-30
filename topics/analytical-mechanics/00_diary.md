@@ -47,3 +47,24 @@
 
 - Axler's *Linear Algebra Done Right* is a long-term goal, after the physics core. Determinants as signed volume scaling is something to test myself with $`2\times2`$ matrices and with the rotation matrix in E11.
 - Lesson: a basic fact can hide behind notation after years away (slope as rise over run).
+
+## 30-11-2026 (Monday, session ended after midnight)
+
+**Module 01, Block B: exact differentials (finished)**
+
+- Exercise 5 done. $`y\,dx-x\,dy`$ is not exact, because $`\partial_y P=1`$ and $`\partial_x Q=-1`$. After multiplying by $`1/y^2`$ it is exact on $`y>0`$ and on $`y<0`$, with $`f=x/y+k`$. The line $`y=0`$ splits the domain into two half-planes, each without holes, so the test is enough on each and the constant can differ between them. The real obstacle to the converse is a puncture that a loop can encircle (the origin case), which comes back with line integrals in Module 04.
+- Exercise 6 done. From $`dU=T\,dS-P\,dV`$ with $`U=U(S,V)`$, I matched $`(\partial U/\partial S)_V=T`$ and $`(\partial U/\partial V)_S=-P`$ and equated the mixed partials, which gives $`(\partial T/\partial V)_S=-(\partial P/\partial S)_V`$. This is the first Maxwell relation.
+- Slip to remember: $`T`$ and $`P`$ are functions of $`(S,V)`$, not constants, so I cannot integrate $`\partial U/\partial S=T`$ as $`ST`$. The exercise only asks for the exactness test, not for $`U`$.
+- Renaming variables in a subject I don't master is risky. Write what each symbol depends on before using it.
+
+**Module 01, Block C: Lagrange multipliers (started)**
+
+- Read Stewart 14.8. The theory is fine: at a constrained extremum $`\nabla f=\lambda\,\nabla g`$, because the level curve of $`f`$ is tangent to the constraint curve.
+- Worked the first two examples. The difficulty is solving the nonlinear systems that come out of $`\nabla f=\lambda\,\nabla g`$ together with the constraint, not the setup.
+- Block C in the guide converted to the A: read / B: do / Done when layout, with understanding-based gates. The "book closed" wording on the D items is a leftover, and I treat those as optional. The ones I'll actually use later are D2 and D5.
+
+**Next**
+
+- Block C exercises: skip-test item 4 is skipped by choice, so E5 and D5 (with notes allowed), plus Stewart 14.8 problems when I have the problem pages.
+- Practice solving the nonlinear systems from Lagrange problems.
+- Boas 4.9 as a second source.
