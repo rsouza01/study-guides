@@ -65,11 +65,23 @@ Legend. **Do** refers to this file's *Derive from scratch* (D1 to D5) and *Bare-
 
 ### Block C: Lagrange multipliers
 
-| Topic | Read | Do | Book problems |
-| --- | --- | --- | --- |
-| Constrained extrema | Stewart 14.8 (read the tangent-gradient argument). Second source: Boas 4.9 (p. 214), Lagrange multipliers | skip-test item 4, E5, D5 | 14.8: two-variable problems with one constraint |
-| Gaussian integral | Stewart 15.3 (the $\sqrt\pi$ example in polar coordinates) | none | none |
-| Delta function as a limit | Griffiths 1.5. EM Module 02 covers it: do it there, not twice | none | |
+**A: read**
+- Stewart 14.8, Lagrange Multipliers. Read the tangent-gradient argument first: at a constrained extremum the level curve of $`f`$ is tangent to the constraint curve, so $`\nabla f = \lambda\,\nabla g`$.
+- Second source: Boas 4.9 (p. 214), Lagrange multipliers. Read it after Stewart.
+- Gaussian integral: Stewart 15.3, the $`\sqrt\pi`$ example in polar coordinates.
+
+**B: do**
+- Skip-test item 4, E5 and D5.
+- Book problems: Stewart 14.8, two-variable problems with one constraint (exact numbers pending the problem pages).
+- Gaussian integral: no exercises, just follow the polar-coordinates step by step.
+
+**Done when**
+- I can explain why $`\nabla f`$ and $`\nabla g`$ are parallel at a constrained extremum, with a sketch of the two curves.
+- For a given problem I can write the system $`\nabla f = \lambda\,\nabla g`$ plus the constraint, and say how many equations and unknowns it has.
+- I can say what $`\lambda`$ measures, in words.
+
+**Not here**
+- Delta function as a limit: Griffiths 1.5, done in EM Module 02, not twice.
 
 ### Block D: the oscillator
 
