@@ -42,16 +42,22 @@ Single and multivariable calculus, basic linear algebra, basic Python. Nothing e
 
 For every topic: the exact reading, the exercises from this file to do, and the group of book problems to pair with them.
 
-Legend. **Do** refers to this file's *Derive from scratch* (D1 to D5) and *Bare-minimum exercises* (E1 to E10), both below. **Book problems** names the group of problems to pair with them; exact numbers are pending your exercise pages.
+Legend. **Do** points to an exercise sheet or to this file's *Derive from scratch* (D1 to D4) and *Bare-minimum exercises* (E1 to E4, E6 to E16), both below. **Book problems** names the group of problems to pair with them; exact numbers are pending your exercise pages.
+
+**Exercise sheets** (folder `exercises/`). Each exercise lives in exactly one place: a block's exercises move to its own sheet, and this file keeps only a pointer.
+- Sheet A: [`01_block_a_check_exercises.md`](exercises/01_block_a_check_exercises.md), 15 exercises.
+- Sheet B: [`01_block_b_check_exercises.md`](exercises/01_block_b_check_exercises.md), 6 exercises.
+- Sheet C: [`01_block_c_check_exercises.md`](exercises/01_block_c_check_exercises.md), 6 exercises. It holds E5 and D5, moved from this file.
+- Blocks D to G: no sheets yet. Their D and E exercises stay at the end of this file until their sheets exist.
 
 ### Block A: partial derivatives and the chain rule (what is held fixed)
 
 | Topic | Read | Do | Book problems |
 | --- | --- | --- | --- |
-| Partial derivatives, higher derivatives | Stewart 14.3 | | 14.3: a few mixed-partial problems (confirm Clairaut's theorem) |
-| Chain rule with a final variable $t$ | Stewart 14.5 | D1, E1 | 14.5: chain-rule problems where all variables depend on $t$. This is exactly $\frac{d}{dt}f(q,\dot q,t)$ |
-| "Which variable is held fixed" | Boas 4.1 (notation), 4.6 (implicit differentiation), 4.7 (more chain rule) | Gate question 1 | Boas 4.6: problems written with $`\left(\frac{\partial u}{\partial x}\right)_y`$ notation |
-| Jacobians | Stewart 15.9. Alternate: Boas 5.4 (p. 258), change of variables in integrals and Jacobians | none now; Modules 08 to 10 use it | 15.9: the first few "find the Jacobian" problems |
+| Partial derivatives, higher derivatives | Stewart 14.3 | Sheet A, exercises 1 and 2 | 14.3: a few mixed-partial problems (confirm Clairaut's theorem) |
+| Chain rule with a final variable $t$ | Stewart 14.5 | Sheet A, exercises 3 to 6; D1, E1 | 14.5: chain-rule problems where all variables depend on $t$. This is exactly $\frac{d}{dt}f(q,\dot q,t)$ |
+| "Which variable is held fixed" | Boas 4.1 (notation), 4.6 (implicit differentiation), 4.7 (more chain rule) | Sheet A, exercises 7 to 9; gate question 1 | Boas 4.6: problems written with $`\left(\frac{\partial u}{\partial x}\right)_y`$ notation |
+| Jacobians | Stewart 15.9. Alternate: Boas 5.4 (p. 258), change of variables in integrals and Jacobians | Sheet A, exercises 10 to 14 (exercise 15 previews Module 08); Modules 08 to 10 use it | 15.9: the first few "find the Jacobian" problems |
 
 **Payoff, to be done in Module 02 and noted here:** Goldstein 1.4 uses $\partial\dot r_i/\partial\dot q_j=\partial r_i/\partial q_j$ and $\frac{d}{dt}\frac{\partial r_i}{\partial q_j}=\frac{\partial\dot r_i}{\partial q_j}$. If D1 is clear, both lemmas are two lines.
 
@@ -59,9 +65,9 @@ Legend. **Do** refers to this file's *Derive from scratch* (D1 to D5) and *Bare-
 
 | Topic | Read | Do | Book problems |
 | --- | --- | --- | --- |
-| Taylor series in several variables | Boas 4.2 (power series in two variables) | skip-test item 5 | Boas 4.2: expand a function of two variables to second order |
-| Exact differentials | Stewart 16.3 first and Boas 4.3 (p. 193, total differentials). You already did Stewart 16.3 in the EM prelude: the test is $P_y=Q_x$ | none | none |
-| Stationary points and the second-derivative test | Boas 4.8 (p. 211), maximum and minimum problems | Block B exercise 3, in `01_block_b_check_exercises.md` | Boas 4.8: find and classify the stationary points of a two-variable function |
+| Taylor series in several variables | Boas 4.2 (power series in two variables) | skip-test item 5; Sheet B, exercises 1 and 2 | Boas 4.2: expand a function of two variables to second order |
+| Exact differentials | Stewart 16.3 first and Boas 4.3 (p. 193, total differentials). You already did Stewart 16.3 in the EM prelude: the test is $P_y=Q_x$ | Sheet B, exercises 4 to 6 | none |
+| Stationary points and the second-derivative test | Boas 4.8 (p. 211), maximum and minimum problems | Sheet B, exercise 3 | Boas 4.8: find and classify the stationary points of a two-variable function |
 
 ### Block C: Lagrange multipliers
 
@@ -71,9 +77,9 @@ Legend. **Do** refers to this file's *Derive from scratch* (D1 to D5) and *Bare-
 - Gaussian integral: Stewart 15.3, the $`\sqrt\pi`$ example in polar coordinates.
 
 **B: do**
-- Skip-test item 4, E5 and D5.
+- Sheet C, exercises 1 to 6. Exercise 1 is the same problem as skip-test item 4 and E5, and exercise 5 is D5; both moved there from this file.
 - Book problems: Stewart 14.8, two-variable problems with one constraint (exact numbers pending the problem pages).
-- Gaussian integral: no exercises, just follow the polar-coordinates step by step.
+- Gaussian integral: Sheet C, exercise 6.
 
 **Done when**
 - I can explain why $`\nabla f`$ and $`\nabla g`$ are parallel at a constrained extremum, with a sketch of the two curves.
@@ -192,8 +198,8 @@ Each session is about 2 hours. After every session, tick the boxes below.
 | Session | Task |
 | --- | --- |
 | 1 | Copy `goldstein_map.md` into `notes/`; the skip-test; log what you missed; Goldstein 1.1 to 1.2 |
-| 2 | Block A: Stewart 14.3, 14.5, Boas 4.1, 4.6, 4.7; D1; E1 |
-| 3 | Blocks B and C: Boas 4.2, 4.3, 4.8, Stewart 14.8, 15.3; D5; E5 |
+| 2 | Block A: Stewart 14.3, 14.5, Boas 4.1, 4.6, 4.7; Sheet A; D1; E1 |
+| 3 | Blocks B and C: Boas 4.2, 4.3, 4.8, Stewart 14.8, 15.3; Sheets B and C |
 | 4 | Block D: Stewart 17.1, 17.3; D4; E6 |
 | 5 | Block E-I: Boas 3.6, 3.7, 3.9, 3.10; E11, E12 |
 | 6 | Block E-II: Boas 3.11, 3.12; skip-test item 1, D2, E2, E3 |
@@ -242,19 +248,21 @@ Each session is about 2 hours. After every session, tick the boxes below.
 
 ## Derive from scratch (book closed)
 
+D5 moved to Sheet C (exercise 5).
+
 - **D1.** The total time derivative of $f(q,\dot q,t)$ and why $\frac{\partial\dot q}{\partial q}=0$ in the partial-derivative sense.
 - **D2.** The spectral theorem for a real symmetric $2\times2$ matrix (eigenvalues real, eigenvectors orthogonal).
 - **D3.** $\mathbf L=\mathbf R\times M\mathbf V+\sum_i\mathbf r_i'\times m\mathbf v_i'$ (the centre-of-mass split of angular momentum).
 - **D4.** The solution of the damped oscillator by the ansatz $e^{\lambda t}$.
-- **D5.** The Lagrange-multiplier condition $\nabla f=\lambda\nabla g$ as a statement about tangent spaces.
 
 ## Bare-minimum exercises (with expected results)
+
+E5 moved to Sheet C (exercise 1).
 
 - **E1. Partial derivatives.** For $f(q,\dot q,t)=\frac12m\dot q^2-\frac12kq^2+\alpha t\,q$ compute $\frac{df}{dt}$ along $q=A\cos\omega t$ both by chain rule and directly; they agree.
 - **E2. Symmetric matrix.** $`\begin{pmatrix}2&-1\\-1&2\end{pmatrix}`$ has eigenvalues $1$ and $3$ with eigenvectors $\frac1{\sqrt2}(1,1)$ and $\frac1{\sqrt2}(1,-1)$.
 - **E3. Quadratic-form pair.** Diagonalize the pair $T=\frac12(\dot x_1^2+\dot x_2^2)$, $V=\frac12(2x_1^2-2x_1x_2+2x_2^2)$; frequencies $\omega^2=1,3$.
 - **E4. Index notation.** Prove $\nabla\times(\nabla\times\mathbf F)=\nabla(\nabla\cdot\mathbf F)-\nabla^2\mathbf F$ with $\epsilon_{ijk}$.
-- **E5. Lagrange multiplier.** The point of $x^2+y^2=1$ nearest to $(2,1)$ is $(2,1)/\sqrt5$, distance $\sqrt5-1$.
 - **E6. Oscillator.** For $\gamma=0.1\omega$ find the decay time $1/\gamma$ and the damped frequency $\omega\sqrt{1-(\gamma/\omega)^2}$.
 - **E7. Matrix exponential.** Compute $e^{\epsilon A}$ for $`A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}`$ and show it is the rotation by angle $\epsilon$ ($\cos\epsilon$, $\sin\epsilon$ entries).
 - **E8. Euler versus leapfrog.** Integrate the harmonic oscillator ($\omega=1$, $x_0=1$) for 100 periods with $\Delta t=0.05$. Forward Euler's energy grows without bound (by a factor $1+\Delta t^2$ per step); leapfrog's energy oscillates within $O(\Delta t^2)$ of the initial value and does not drift.
