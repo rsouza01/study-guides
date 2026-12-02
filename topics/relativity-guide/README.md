@@ -1,5 +1,8 @@
 # Relativity: a Three-Part Study Guide (Special Relativity, General Relativity, and Physics as Geometry)
 
+
+![GR](GR.png)
+
 **Goal:** go from the invariant interval to Einstein's equations, solve the classic problems (orbits, waves, stars, black holes, cosmology), and then re-learn the same theory in its modern geometric form (manifolds, forms, connections, bundles) so that general relativity and gauge theory read as one subject.
 
 **Format:** the same skeleton as the other guides in this repository: one markdown file per module with a skip-test, prerequisites, an exact reading map (book, section, printed and PDF pages), a topic checklist, **sniper exercise lists** (bare minimum, core, stretch, skip, with exact exercise numbers), derivations to own, check-up exercises with answers, pitfalls, gate questions and a cheat-sheet outline.
