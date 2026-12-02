@@ -68,3 +68,21 @@
 - Block C exercises: skip-test item 4 is skipped by choice, so E5 and D5 (with notes allowed), plus Stewart 14.8 problems when I have the problem pages.
 - Practice solving the nonlinear systems from Lagrange problems.
 - Boas 4.9 as a second source.
+
+## 02-12-2026 (Wednesday, session ran past midnight)
+
+Skipped 01-12: very tired, rest day.
+
+**Module 01, Block C: Lagrange multipliers (theory finished)**
+
+- Finished the Stewart 14.8 theory, including the case with two constraints. The Stewart example maximizes a function on the intersection of a plane and a cylinder, which is a curve (an ellipse).
+- Geometry behind two constraints: the tangent to the curve is perpendicular to both $`\nabla g`$ and $`\nabla h`$, and at a constrained extremum $`\nabla f`$ is perpendicular to it too. In 3D the perpendicular directions form a plane that contains $`\nabla g`$ and $`\nabla h`$, so $`\nabla f=\lambda\,\nabla g+\mu\,\nabla h`$. Same argument as D5, with one more gradient. The tangent direction is $`\nabla g\times\nabla h`$.
+- The same surfaces that cut out the curve also describe the boundary of an integration region. Same geometry, two questions: for integrals I parametrize the boundary to write limits, for Lagrange I search for extremes along it.
+- Where multipliers show up later: the eigenvalue problem (extremize $`\mathbf x^TA\mathbf x`$ on $`|\mathbf x|=1`$ gives $`A\mathbf x=\lambda\mathbf x`$, the quantum variational method), constraint forces in Lagrangian mechanics (Module 04), maximum entropy with fixed energy and particle number (Boltzmann distribution), and multiplier fields in gauge theories.
+- The method is easy; what changes in the advanced cases is what gets extremized (a function, a functional, a field).
+
+**Next**
+
+- Block C sheet (`exercises/01_block_c_check_exercises.md`), a few at a time. Exercise 1 first, as a warm-up. There are a lot of them, so some can wait for a quiet slot.
+- Optional check on the two-constraint example: confirm that $`\nabla g\times\nabla h`$ is perpendicular to $`\nabla f`$ at the solution.
+- Boas 4.9 as a second source, if time allows.
