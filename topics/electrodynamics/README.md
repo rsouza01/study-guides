@@ -1,5 +1,7 @@
 # Classical Electrodynamics as Field Theory: a Study Guide (Stewart, Griffiths, Purcell, Jackson)
 
+![Maxwell Equations](max_equ.png)
+
 **Target:** the theoretical minimum for QFT and QCD, plus the radiation physics of compact objects (pulsar and magnetar emission is a co-equal goal).
 **Starting point, stated honestly:** you remember the *concepts* of electromagnetism and can talk about them, but you cannot yet do the math or solve the exercises. This guide is built on that fact. It is not Jackson with a short warm-up: it is a **problem-solving ramp** (Stewart $\to$ Griffiths and Purcell $\to$ Jackson) in which every Jackson topic is preceded by the easier version of the same technique.
 **Format:** an overview (this file), one file per module, and an appendix. Each module has the skeleton of your other guides: why it matters, a skip-test, prerequisites, a topic checklist, **method cards** (step-by-step recipes for the problem types), a reading plan, derivations, ten exercises with expected results, pitfalls, gate questions, a cheat sheet.
