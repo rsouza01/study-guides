@@ -1,4 +1,7 @@
-# fa-pbh — Primordial black holes: survival under Hawking evaporation and bath absorption
+# Primordial black holes: survival under Hawking evaporation and bath absorption
+
+
+![PBHs](pbh.jpg)
 
 A pragmatic, computational guide to be *sharp on the draft* "Hawking evaporation, cosmological thermal
 absorption and the survival boundary of primordial black holes" (de Avellar, Custódio, Valentim, de Jesus,
