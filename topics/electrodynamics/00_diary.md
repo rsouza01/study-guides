@@ -166,3 +166,39 @@
 **Next**
 - Back to analytical mechanics tomorrow.
 - Next EM session (or next week, after AM): finish step 6, then exercise 4.
+
+
+## 2026-12-03 (Thu): EM Module 02, Session 2, exercises 3 (closed) and 4
+
+**Done**
+- Exercise 3, step 6: ∇²(1/r) = −4π δ³(r). Steps 4 and 5 give the same integral for every V, so the integrands are equal as distributions. Exercise 3 is closed.
+- Exercise 4 (point and moving charge):
+  - (a) ρ = q δ³(x − r(t)) and J = ρ v = q v δ³(x − r(t)).
+  - (b) ∂_t ρ = −q v·∇δ³ (product rule over the three delta factors, chain rule inside each), and ∇·J = +q v·∇δ³, so ∂_t ρ + ∇·J = 0 with ṙ = v.
+- Session 2, part B: all Must items are done. Jackson 1.3 and exercises 3 and 4 are closed.
+
+**Insights**
+- The time derivative of δ(x − r_x(t)) is −ṙ_x times the derivative of δ with respect to its argument. If ∂_t stays on the delta as well as −ṙ_x, the chain rule has been counted twice (units: ṙ² in ∂_t ρ).
+- For me a prime means a space derivative. The leftover factor is the same as ∂_x δ(x − r_x(t)), because ∂u/∂x = 1 for u = x − r_x(t). That identification is what lets me compare with ∇·J.
+- ∇ is a vector, (∂_x, ∂_y, ∂_z), not the sum of the three derivatives. ∇·J pairs each derivative with its own component of J. In ∂_x of δ³, the y and z deltas behave as constants.
+- J = ρ v: charge density times velocity, in A/m². The continuity equation says charge can't vanish at x and appear at y. In QM the probability density and the probability current play the same role.
+- The continuity equation returns in Modules 10 (Maxwell, gauge), 12 (conservation laws), 15 (covariant form, ∂_μ J^μ = 0) and 17 (gauge invariance and Noether).
+
+**Fixes for my write-up**
+- Write the bracket after v⃗· with commas, as a vector, not with plus signs.
+- Keep the primes on all three delta terms.
+
+**Decisions**
+- Boas: I own the 2nd edition and the guides cite Boas by topic only, with no section numbers.
+- Idea shelved for later: small warm-up exercises on the continuity equation (rigid motion in 1D, a travelling wave, steady current, integral form).
+
+**Still open**
+- Should: Griffiths 1.48 and 1.64, to do during the day. Could: Griffiths 1.49 and Jackson 1.2.
+- Revisit Jackson 1.3(d) (the disc in spherical coordinates).
+
+**Next**
+- Session 3: Fourier transforms and index notation (Riley §13.1 and §26, then exercises 5, 9 and 10).
+- Decide about merging the book problems and module exercises into one list per session.
+- Once the Module 02 layout is confirmed, refactor Modules 03 to 22.
+
+
