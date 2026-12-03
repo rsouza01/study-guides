@@ -4,11 +4,12 @@ This file says **what to study and where**. The exercises live in separate files
 
 - `exercises/02_session_1_delta_basics_exercises.md`
 - `exercises/02_session_2_three_dimensions_exercises.md`
-- `exercises/02_session_3_fourier_and_index_notation_exercises.md`
+- `exercises/02_session_3_fourier_exercises.md`
+- `exercises/02_session_4_index_notation_exercises.md`
 
 ## At a glance
 
-- **Time:** 2 weeks, four sessions (three of work and one spare).
+- **Time:** about 2 to 3 weeks, five sessions (four of work and one spare).
 - **Session structure:** part A (read), then part B (exercises, in the exercise file of that session). About two and a half hours in all.
 - **Pinned to:** Griffiths 5th ed. (2024), Jackson 3rd ed. (1999), Purcell and Morin 3rd ed. (2013, SI), Riley, Hobson and Bence 3rd ed. Page numbers are the printed book pages.
 - **Moved out:** contour integration (Cauchy's theorem, residues, Jordan's lemma, closing contours, the $`\pm i\epsilon`$ prescription, the principal value and the Sokhotski formula). It is taught in the complex analysis guide (CA04 to CA09) and is first needed in Module 11.
@@ -27,10 +28,12 @@ This file says **what to study and where**. The exercises live in separate files
 
 **Riley, Hobson and Bence (3rd ed.)**
 
-- §13.1 Fourier transforms, pp. 433 to 453: the Dirac $`\delta`$-function, its relation to Fourier transforms, convolution, Parseval, Fourier transforms in higher dimensions
+Read in this order: series, then transforms, then tensors, then the ODE kit.
+
 - Chapter 12 Fourier series, pp. 415 to 426: §12.1 to §12.3 and §12.7
+- §13.1 Fourier transforms, pp. 433 to 453: the Dirac $`\delta`$-function, its relation to Fourier transforms, convolution, Parseval, Fourier transforms in higher dimensions
 - Chapter 26 Tensors (index notation), pp. 928 to 944: §26.1 notation, §26.3 Cartesian tensors, §26.8 the tensors $`\delta_{ij}`$ and $`\epsilon_{ijk}`$
-- ODE kit: §15.1 (p. 492) and §17.4 Sturm-Liouville (p. 564)
+- ODE kit: §15.1 (p. 492), then §17.4 Sturm-Liouville (p. 564)
 
 **Stewart is not enough here.**
 
@@ -61,7 +64,7 @@ Run this first. Log every item you miss: those items set how much time the modul
 | 2 | Session 1 (exercise 2) |
 | 3 | Session 2 (exercise 3) |
 | 4 | Session 3 (exercise 5) |
-| 5 | Session 3 (exercise 10) |
+| 5 | Session 4 (exercise 10) |
 
 ## Prerequisites
 
@@ -138,25 +141,39 @@ Module 01.
 - the flux argument for $`\nabla^2\frac1r`$ is written on one page
 - Jackson 1.3(a) agrees with your Griffiths 1.47(c)
 
-### Session 3: Fourier transforms and index notation
+### Session 3: Fourier series and Fourier transforms
 
 **A: read**
 
-- Riley §13.1 (pp. 433 to 453).
-- Riley §26.1, §26.3, §26.8 (pp. 928 to 944).
+- Riley §12.1 to §12.3 and §12.7 (pp. 415 to 426): Fourier series first.
+- Riley §13.1 (pp. 433 to 453): the transform, as the series on an interval that grows without limit.
 
-**B: do** → `exercises/02_session_3_fourier_and_index_notation_exercises.md`
+**B: do** → `exercises/02_session_3_fourier_exercises.md`
 
 **Done when**
 
 - the Gaussian transform and the Yukawa transform are done
-- both index-notation identities are proved with $`\epsilon_{ijk}`$
+- you can say in your own words how the transform comes out of the series when the interval grows
 
-### Session 4 (spare): ODE kit and consolidation
+### Session 4: index notation and the ODE kit
 
 **A: read**
 
-- ODE kit: Riley §15.1 (p. 492) and §17.4 (p. 564), read only.
+- Riley §26.1, §26.3, §26.8 (pp. 928 to 944).
+- ODE kit: Riley §15.1 (p. 492), then §17.4 (p. 564), read only.
+
+**B: do** → `exercises/02_session_4_index_notation_exercises.md`
+
+**Done when**
+
+- both index-notation identities are proved with $`\epsilon_{ijk}`$
+- you can name the solutions of $`y''\pm k^2y=0`$ and of the Euler equation without looking them up
+
+### Session 5 (spare): consolidation
+
+**A: read**
+
+- Nothing new. Reread whatever the exercises exposed.
 
 **B: do**
 
@@ -174,8 +191,9 @@ Module 01.
 - [ ] Skip-test done, misses logged
 - [ ] Session 1: read and exercises done
 - [ ] Session 2: read and exercises done
-- [ ] Session 3: read and exercises done
-- [ ] Session 4: cheat sheet written, skip-test redone
+- [ ] Session 3: Fourier series and transforms, read and exercises done
+- [ ] Session 4: index notation and ODE kit, read and exercises done
+- [ ] Session 5: cheat sheet written, skip-test redone
 
 ## Problem set (pinned)
 
