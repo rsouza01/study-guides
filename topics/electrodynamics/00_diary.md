@@ -202,3 +202,30 @@
 - Once the Module 02 layout is confirmed, refactor Modules 03 to 22.
 
 
+## 2026-12-06 (Sunday): EM Module 02, Session 3 starts (Fourier series, then transforms)
+
+### Done
+- Read Riley §12.1 to §12.3 (Fourier series) and did some derivations. The series is well assimilated.
+- Started the Fourier transform reading (§13.1). The subject is still fresh.
+- §12.7, the rest of §13.1 and the exercises are still to do.
+
+### Insights
+- Any function on a symmetric domain is a sum of an even and an odd part: f(x) = ½[f(x) + f(−x)] + ½[f(x) − f(−x)]. The only hidden condition is that f(−x) exists.
+- Same structure as parity and as particle exchange in QM: an operator P with P² = 1 and projectors (1 ± P)/2. For two particles that gives the symmetric (bosons) and antisymmetric (fermions) parts. For three or more particles there are also mixed symmetries.
+- The transform is a change of basis, not a new problem: e^{iωt} are the eigenfunctions of d/dt, so d/dt becomes multiplication by iω and a linear constant-coefficient differential equation becomes an algebraic one. Same idea as diagonalizing a matrix.
+- Fourier is global and eigenbasis-like, not a Taylor analogue (Taylor is local, in powers at one point).
+- Simplest example: f' + a f = δ(t) gives f̃ = 1/(a + iω), so f = Θ(t) e^{−at}. Checked by transforming forward instead of using a contour.
+- Poisson in Fourier space: φ̃ = ρ̃/(ε₀ k²), so the 1/k² is the Coulomb potential. This is where Exercise 9 is heading.
+- Three kinds of questions: f is the unknown (solve the equation), f is given and the question is about its frequency content, or f is given and the quantity is easier in ω (Parseval, convolution).
+
+### Doubts
+- None open. The uncertainty principle is left for tomorrow.
+
+### Still open
+- Riley §12.7 and the rest of §13.1.
+- Session 3 part B: Riley 13.1 and 13.5, Module exercises 5 (Gaussian) and 9 (Yukawa and Coulomb) as Must; Riley 13.3, 13.7, 12.5 as Should; Riley 12.1 as Could.
+- Griffiths 1.48 and 1.64 (Should) and 1.49 and Jackson 1.2 (Could) in spare time, not study time.
+
+### Next
+- Finish the transform reading, then the uncertainty principle with the Gaussian in mind.
+- Then the Must exercises of Session 3.
