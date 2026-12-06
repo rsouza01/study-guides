@@ -205,9 +205,8 @@
 ## 2026-12-06 (Sunday): EM Module 02, Session 3 starts (Fourier series, then transforms)
 
 ### Done
-- Read Riley §12.1 to §12.3 (Fourier series) and did some derivations. The series is well assimilated.
+- Read Riley §12.1 to §12.3 and §12.7 (Fourier series) and did some derivations. The series is well assimilated.
 - Started the Fourier transform reading (§13.1). The subject is still fresh.
-- §12.7, the rest of §13.1 and the exercises are still to do.
 
 ### Insights
 - Any function on a symmetric domain is a sum of an even and an odd part: f(x) = ½[f(x) + f(−x)] + ½[f(x) − f(−x)]. The only hidden condition is that f(−x) exists.
@@ -222,7 +221,7 @@
 - None open. The uncertainty principle is left for tomorrow.
 
 ### Still open
-- Riley §12.7 and the rest of §13.1.
+- Rest of the Riley §13.1 reading.
 - Session 3 part B: Riley 13.1 and 13.5, Module exercises 5 (Gaussian) and 9 (Yukawa and Coulomb) as Must; Riley 13.3, 13.7, 12.5 as Should; Riley 12.1 as Could.
 - Griffiths 1.48 and 1.64 (Should) and 1.49 and Jackson 1.2 (Could) in spare time, not study time.
 
