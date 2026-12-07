@@ -228,3 +228,27 @@
 ### Next
 - Finish the transform reading, then the uncertainty principle with the Gaussian in mind.
 - Then the Must exercises of Session 3.
+
+
+## 2026-12-07 (Monday): EM Module 02, Session 3 continues (Fourier transforms)
+
+### Done
+- Studied the uncertainty principle (afternoon).
+- Read Fraunhofer diffraction without much effort. Decided to leave it for later, when it is really needed.
+- Studied the relation between the Dirac delta and Fourier transforms.
+- Read Riley §13.1 up to the section on odd and even functions.
+
+### Insights
+- Reading depth for Riley pp. 433 to 453: re-derive the transform definition, delta relation, odd and even functions, convolution, Parseval and the higher-dimensional transform (they feed Riley 13.1 and 13.5 and Exercises 5 and 9). Fraunhofer is an application: the aperture is the function and the far-field pattern is its transform. Nothing in Session 3 depends on it.
+
+### Doubts
+- None open.
+
+### Still open
+- Riley §13.1: convolution and deconvolution, then the remaining sections (including Parseval and the higher-dimensional transform) to finish the chapter.
+- Session 3 part B: Riley 13.1 and 13.5, Module exercises 5 (Gaussian) and 9 (Yukawa and Coulomb) as Must; Riley 13.3, 13.7, 12.5 as Should; Riley 12.1 as Could.
+- Fraunhofer diffraction: revisit if needed later.
+- Guide update (on Claude's side): add the uncertainty principle and Fraunhofer diffraction to the §13.1 topic list, with the reading depth above.
+
+### Next
+- Convolution and deconvolution, finish the chapter, then go back to the exercises.
