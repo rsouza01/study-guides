@@ -252,3 +252,33 @@
 
 ### Next
 - Convolution and deconvolution, finish the chapter, then go back to the exercises.
+
+## 2026-12-08 (Tuesday): EM Module 02, Session 3 continues (convolution)
+
+### Done
+- Read Riley §13.1 on convolution and deconvolution. The book's examples did not help, so I built the intuition with a pill example in chat instead.
+- Worked the discrete case: pills taken [1, 2], one-pill effect [3, 2, 1], total effect [3, 8, 5, 2]. Check: 3 + 8 + 5 + 2 = 18 = (1 + 2) × (3 + 2 + 1).
+- Derived the continuous version: h(z) = ∫ f(x) g(z − x) dx.
+- Mapped it to Riley's setup: f is the true signal, g is the apparatus response, h is what the instrument reports.
+
+### Insights
+- Convolution: every input event leaves its own copy of the same response pattern, shifted to when the event happened and scaled by its size, and the copies are added.
+- The flip in g(z − x) is not mysterious: z − x is the age of the contribution (or the distance from the source), so g is read backwards along x.
+- The result is a function of z, and x is the dummy variable that is integrated away.
+- δ is the identity for convolution, δ * g = g. A point source gives back the bare apparatus response, which is how an apparatus function is measured.
+- ∫ (f * g) = (∫ f)(∫ g). The convolution is symmetric: f * g = g * f.
+- Linked to the transform: h̃ = f̃ g̃, so deconvolution (recovering f from a blurred h) becomes a division. Same trick as turning a differential equation into an algebraic one.
+- Writing g(z − x) assumes the apparatus blurs the same way everywhere. That is the condition for a convolution.
+
+### Doubts
+- I could not see the convolution in the transform domain yet (why the transform of f * g is f̃ g̃). That is the next step.
+- Layout confusion: Exercise 9 is in `exercises/02_session_3_fourier_exercises.md` (numbers 6 to 8 moved to the complex analysis guide), but the module file also has a "Problem set (pinned)" table with exercises, which made me think they were in two places. Decision: the module file should hold only what to read and why, with no exercises at all (including the table). To fix tomorrow.
+
+### Still open
+- Rest of Riley §13.1: finish the convolution theorem, then Parseval and the higher-dimensional transform.
+- Session 3 part B: Riley 13.1 and 13.5, Module exercises 5 (Gaussian) and 9 (Yukawa and Coulomb) as Must; Riley 13.3, 13.7, 12.5 as Should; Riley 12.1 as Could.
+- Fraunhofer diffraction: read lightly, revisit if needed.
+
+### Next
+- Move the problem-set table out of the module file and into the session exercise files (one block per session), then apply the same rule when refactoring Modules 03 to 22.
+- Finish the chapter, then go back to the exercises.
