@@ -282,3 +282,29 @@
 ### Next
 - Move the problem-set table out of the module file and into the session exercise files (one block per session), then apply the same rule when refactoring Modules 03 to 22.
 - Finish the chapter, then go back to the exercises.
+
+## 2026-12-10 (Thursday): EM Module 02, Session 3 continues (convolution, seen working)
+
+### Done
+- Spent the study day on the convolution mechanism. Reading was not enough, so I needed to see it working.
+- Built a small program, `fourier-convolution-poc` (GitHub, rsouza01): a brute-force numerical convolution, a box f on [0, 1] with g = e^{−t} for t ≥ 0, plotted against the analytic curve I derived by hand (three cases: t < 0, 0 ≤ t ≤ 1, t > 1).
+- The numerical and analytic curves agree. Checked afterwards: maximum error 0.005, equal to the step Δ, at t = 0.
+
+### Insights
+- Analytic reference by hand: for 0 ≤ t ≤ 1 the result is 1 − e^{−t}, and for t > 1 it is (e − 1) e^{−t}.
+- The error of the Riemann sum is first order in Δ: the closed box counts both endpoint samples in full, so the edge error is about Δ.
+- The plot shows the result, not the mechanism. For the intuition I need a view at a fixed t with f(τ), the flipped and shifted g(t − τ) and their shaded product, and the area of that product is the value at t.
+- Next test of the theory is numerical: convolution in the direct domain versus transform, multiply, transform back.
+
+### Doubts
+- None open.
+
+### Still open
+- POC to-do list: readable plot with the difference shown; error versus Δ; the sliding mechanism view; other cases against known answers (box with box, Gaussian with Gaussian, narrow pulse, symmetry, area of the result equals the product of areas); the convolution theorem check through the transform; README and housekeeping.
+- Rest of Riley §13.1: the convolution theorem in the transform domain, Parseval and the higher-dimensional transform.
+- Session 3 part B: Riley 13.1 and 13.5, Module exercises 5 (Gaussian) and 9 (Yukawa and Coulomb) as Must; Riley 13.3, 13.7, 12.5 as Should; Riley 12.1 as Could.
+- Guide layout (on Claude's side): move the problem-set table out of the module file into the exercises files, with no exercises left in the module file, then apply the same rule when refactoring Modules 03 to 22.
+
+### Next
+- Finish the POC to-do list, starting with the mechanism view.
+- Finish the chapter, then go back to the exercises.
