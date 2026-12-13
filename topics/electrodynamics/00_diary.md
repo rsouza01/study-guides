@@ -308,3 +308,29 @@
 ### Next
 - Finish the POC to-do list, starting with the mechanism view.
 - Finish the chapter, then go back to the exercises.
+
+## 2026-12-13 (Sunday): EM Module 02, Session 3: end of §13.1, first exercise
+
+### Done
+- Back after a few days off. Finished the Riley §13.1 reading, without going through every detail of the convolution part.
+- Started Session 3 part B with Riley 13.1: the Fourier transform of e^{−|t|}. Part (a) done by hand, using Fourier's inversion theorem and the even and odd shortcuts. Integrals checked against Wolfram and the calculator.
+
+### Insights
+- Normalization: Riley, as far as I remember, splits 1/√(2π) between the transform and its inverse, while the guide uses 1/(2π) only in the inverse. For Riley's exercises, use Riley's definition. The answer then differs from the guide's convention by a constant factor, not by an error. To confirm against the definition at the start of §13.1.
+- The integral of a product is not the product of the integrals when both factors depend on the same variable (I tried to split ∫ e^{t − iωt} dt this way).
+- Instead: treat c = (1 − iω) as a constant in e^{ct} and use ∫ e^{ct} dt = e^{ct}/c. At the lower limit −∞, e^{t} goes to zero and the oscillating factor e^{−iωt} has size 1, so the first factor decides.
+- Dormant techniques (even and odd integrals, exponential integrals with complex constants, limits at ±∞) came back within one problem. Candidates for the cheat sheet.
+
+### Doubts
+- Convolution still feels like a mathematical curiosity: about 50% of the "why", the penny has not dropped. I want to see the need for it in the exercises. Expectation: Exercise 9 (Poisson becomes a division, Coulomb transform 4π/k²) and later Green functions.
+- Understanding the mechanism at fixed t better: the sliding view in the POC to-do list.
+
+### Still open
+- Riley 13.1 item (b).
+- Riley 13.5, then Exercises 5 (Gaussian) and 9 (Yukawa and Coulomb), all Must.
+- Should: Riley 13.3, 13.7, 12.5. Could: Riley 12.1.
+- POC to-do list, mechanism view first.
+- Guide layout (on Claude's side): move the problem-set table out of the module file.
+
+### Next
+- Tomorrow is an AM day. Item (b) only if there is time, then back to the Must exercises on Thursday or Friday.
