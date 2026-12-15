@@ -86,3 +86,26 @@ Skipped 01-12: very tired, rest day.
 - Block C sheet (`exercises/01_block_c_check_exercises.md`), a few at a time. Exercise 1 first, as a warm-up. There are a lot of them, so some can wait for a quiet slot.
 - Optional check on the two-constraint example: confirm that $`\nabla g\times\nabla h`$ is perpendicular to $`\nabla f`$ at the solution.
 - Boas 4.9 as a second source, if time allows.
+
+## 15-12-2026 (Tuesday, session ran past midnight)
+
+Skipped 14-12: too tired.
+
+**Planning decisions for Module 01**
+
+- Block C (Lagrange multipliers) is an auxiliary tool, not primary material, so I keep it light. Plan: exercises 1, 2 and 4 on the sheet, 3 if I feel like it, 6 (Gaussian integral) as a quick one, 5 (parallel gradients) optional. I skip the long Stewart 14.8 problem sets. Time goes to the primary material (normal modes, the spectral theorem, later the Lagrangian machinery).
+- "Done when" works as a self-check of what to re-read later, not as a gate. The tools come back where they are needed (Lagrange multipliers in Module 04, the variational method in quantum mechanics), and I will learn them better there.
+
+**Module 01, Block C: exercise 1 (done)**
+
+- Nearest point of the circle $`x^2+y^2=1`$ to $`(2,1)`$, with $`f=(x-2)^2+(y-1)^2`$ and $`g=x^2+y^2`$. System: $`x-2=\lambda x`$, $`y-1=\lambda y`$, $`x^2+y^2=1`$. Eliminating $`\lambda`$ gives $`y=x/2`$, then $`x=\pm2\sqrt5/5`$ and $`y=\pm\sqrt5/5`$.
+- Slip to remember: I carried the $`\pm`$ into $`y`$ as an independent choice and got four candidates. The relation $`y=x/2`$ ties the signs, so only two points solve the system. Habit: substitute every candidate back into all the original equations, including the ones used for the elimination.
+- Result: nearest point $`(2\sqrt5/5,\ \sqrt5/5)`$ with $`f=6-2\sqrt5`$ and distance $`\sqrt5-1`$. Farthest point $`(-2\sqrt5/5,\ -\sqrt5/5)`$ with $`f=6+2\sqrt5`$ and distance $`\sqrt5+1`$. $`f`$ is the squared distance, so the exercise needs one more square root.
+- Shortcut seen: expanding $`f`$ and using $`x^2+y^2=1`$ turns $`f`$ into a linear expression in $`x`$ and $`y`$, which makes the exact values quick.
+- Used Excel for the arithmetic first, then redid it by hand on a scratch sheet to keep the official sheet clean.
+
+**Next**
+
+- Exercise 2 (what $`\lambda`$ measures), then exercise 4 (hyperbola), exercise 3 if time allows.
+- Exercise 6 (Gaussian integral) as a quick one, exercise 5 optional.
+- Then Block D (the oscillator): Stewart 17.1 and 17.3.
