@@ -109,3 +109,20 @@ Skipped 14-12: too tired.
 - Exercise 2 (what $`\lambda`$ measures), then exercise 4 (hyperbola), exercise 3 if time allows.
 - Exercise 6 (Gaussian integral) as a quick one, exercise 5 optional.
 - Then Block D (the oscillator): Stewart 17.1 and 17.3.
+
+## 16-12-2026 (Wednesday)
+
+**Module 01, Block C: exercises 2 and 4 (done)**
+
+- Exercise 2: maximize $`f=xy`$ on $`x+y=c`$. System $`y=\lambda`$, $`x=\lambda`$, $`x+y=c`$, so $`\lambda=c/2`$, $`x=y=c/2`$ and $`f^*(c)=c^2/4`$. Then $`\mathrm d f^*/\mathrm d c=c/2=\lambda`$. So $`\lambda`$ is the rate at which the best achievable value changes when the constraint constant changes: relax the constraint by a little, the optimum improves by about $`\lambda`$ times that.
+- Slip to remember: I wrote $`\partial_x(x+y)=0`$ instead of $`1`$ (tired). The system then forced $`x=y=0`$, which contradicts $`x+y=c`$ with $`c>0`$. A system that contradicts the constraint usually means a wrong gradient.
+- Exercise 2 also needs a check that the critical point is a maximum: eliminate $`y`$ and look at the one-variable function.
+- Exercise 4: extremize $`f=x^2+y^2`$ on $`xy=1`$. Two values $`\lambda=\pm2`$. For $`\lambda=2`$ the points are $`(1,1)`$ and $`(-1,-1)`$, with $`f=2`$. For $`\lambda=-2`$ there is no real solution ($`y=-x`$ contradicts $`xy=1`$). With $`x=t`$, $`y=1/t`$ we get $`f(t)=t^2+1/t^2`$, so $`f'=0`$ gives $`t=\pm1`$ and $`f''(\pm1)=8>0`$: local minimum $`f=2`$. For large $`t`$ the function grows without bound, so there is no maximum.
+- The second-derivative test works by evaluating $`f''`$ at the critical points and looking at the sign, not by solving $`f''=0`$.
+- Main lesson: the multiplier equations only give candidates. To decide between maximum, minimum or neither, compare values at the candidates when the constraint set is closed and bounded (extremes then exist), and otherwise check by hand: second derivative on a parametrization, elimination of a variable, or limits. Se virar nos 30.
+
+**Planning**
+
+- Block D (the oscillator) tomorrow: Stewart 17.1 and 17.3. Block C exercises 3, 5 and 6 depend on mood.
+- In a couple of weeks: a leftover and review week (spare sessions 11 to 14 of the guide). Pending: Block A exercise 4 (cross terms), exercise 10 (the Jacobian determinant line), optional exercise 15, and Block C exercises 3, 5 and 6.
+- 
