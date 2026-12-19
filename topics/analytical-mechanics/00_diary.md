@@ -125,4 +125,22 @@ Skipped 14-12: too tired.
 
 - Block D (the oscillator) tomorrow: Stewart 17.1 and 17.3. Block C exercises 3, 5 and 6 depend on mood.
 - In a couple of weeks: a leftover and review week (spare sessions 11 to 14 of the guide). Pending: Block A exercise 4 (cross terms), exercise 10 (the Jacobian determinant line), optional exercise 15, and Block C exercises 3, 5 and 6.
-- 
+
+
+## 18-12-2026 (Friday)
+
+**Module 01, Block D: the oscillator (started)**
+
+- Stewart 17.1: read the part on second-order linear equations with constant coefficients up to the auxiliary equation, and stopped just before the three cases of its roots. All of it is familiar, so it is a quick review.
+
+**Complex calculus review (day side track)**
+
+- Boas, the chapter on complex numbers (chapter 2): read it all, with the knowledge coming back easily. Doubts about the De Moivre relation, to check with pen and paper when I work through the chapter properly.
+- Had a first look at Boas's chapter on functions of a complex variable. Boas is a methods book for physicists and engineers: results come with short or sketchy proofs and many worked examples, not full rigor. For a review pass that is what I want. Plan: Boas for intuition and computation now, a formal text later, once the mechanics and the intuition are in place.
+- Insight about power series: the series of $`f`$ around $`a`$ converges for $`|x-a|<r`$ and diverges for $`|x-a|>r`$, and it converges faster the closer $`x`$ is to $`a`$. The radius $`r`$ is the distance from $`a`$ to the nearest singularity of $`f`$ in the complex plane. Example: $`1/(1+x^2)`$ is smooth on the real line, but its series about $`0`$ has $`r=1`$, because the singularities are at $`\pm i`$. Divergence only means the series stops describing the function, not that the function misbehaves.
+
+**Next**
+
+- Finish Stewart 17.1 (the three cases of the auxiliary equation), then Stewart 17.3 (springs: simple, damped, forced).
+- E6 from the main file (decay time and damped frequency for $`\gamma=0.1\omega`$); D4 is optional.
+- Ask for the Block D exercise sheet when I'm ready.
