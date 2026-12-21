@@ -42,13 +42,14 @@ Single and multivariable calculus, basic linear algebra, basic Python. Nothing e
 
 For every topic: the exact reading, the exercises from this file to do, and the group of book problems to pair with them.
 
-Legend. **Do** points to an exercise sheet or to this file's *Derive from scratch* (D1 to D4) and *Bare-minimum exercises* (E1 to E4, E6 to E16), both below. **Book problems** names the group of problems to pair with them; exact numbers are pending your exercise pages.
+Legend. **Do** points to an exercise sheet or to this file's *Derive from scratch* (D1 to D3) and *Bare-minimum exercises* (E1 to E4, E7 to E9, E11 to E16), both below. **Book problems** names the group of problems to pair with them; exact numbers are pending your exercise pages.
 
 **Exercise sheets** (folder `exercises/`). Each exercise lives in exactly one place: a block's exercises move to its own sheet, and this file keeps only a pointer.
 - Sheet A: [`01_block_a_check_exercises.md`](exercises/01_block_a_check_exercises.md), 15 exercises.
 - Sheet B: [`01_block_b_check_exercises.md`](exercises/01_block_b_check_exercises.md), 6 exercises.
 - Sheet C: [`01_block_c_check_exercises.md`](exercises/01_block_c_check_exercises.md), 6 exercises. It holds E5 and D5, moved from this file.
-- Blocks D to G: no sheets yet. Their D and E exercises stay at the end of this file until their sheets exist.
+- Sheet D: [`01_block_d_check_exercises.md`](exercises/01_block_d_check_exercises.md), 7 exercises (two optional, one for later with Goldstein 3.3). It holds D4, E6 and E10, moved from this file.
+- Blocks E to G: no sheets yet. Their D and E exercises stay at the end of this file until their sheets exist.
 
 ### Block A: partial derivatives and the chain rule (what is held fixed)
 
@@ -93,10 +94,10 @@ Legend. **Do** points to an exercise sheet or to this file's *Derive from scratc
 
 | Topic | Read | Do | Book problems |
 | --- | --- | --- | --- |
-| Second-order linear equations with constant coefficients | Stewart 17.1 (the auxiliary equation and its three cases) | skip-test item 2, D4, E6 | 17.1: homogeneous problems with initial conditions |
-| Damped and driven vibrations | Stewart 17.3 (springs: simple, damped, forced) | E6 | 17.3: damped-spring problems |
+| Second-order linear equations with constant coefficients | Stewart 17.1 (the auxiliary equation and its three cases) | Sheet D, exercises 1 to 3 (skip-test item 2 is exercises 1 and 2; exercise 3 is D4, optional) | 17.1: homogeneous problems with initial conditions |
+| Damped and driven vibrations | Stewart 17.3 (springs: simple, damped, forced) | Sheet D, exercises 4 and 5 (exercise 4 is E6); exercise 6 is an optional forced-oscillation preview | 17.3: damped-spring problems |
 | Q factor and resonance, in full | Goldstein 6.5 (p. 258), in Module 06 | none now | none |
-| Phase portraits | Goldstein 3.3 (p. 76) for the effective-potential picture | E10 | none |
+| Phase portraits | Goldstein 3.3 (p. 76) for the effective-potential picture | Sheet D, exercise 7 (old E10) | none |
 
 ### Block E: linear algebra (extended)
 
@@ -200,13 +201,13 @@ Each session is about 2 hours. After every session, tick the boxes below.
 | 1 | Copy `goldstein_map.md` into `notes/`; the skip-test; log what you missed; Goldstein 1.1 to 1.2 |
 | 2 | Block A: Stewart 14.3, 14.5, Boas 4.1, 4.6, 4.7; Sheet A; D1; E1 |
 | 3 | Blocks B and C: Boas 4.2, 4.3, 4.8, Stewart 14.8, 15.3; Sheets B and C |
-| 4 | Block D: Stewart 17.1, 17.3; D4; E6 |
+| 4 | Block D: Stewart 17.1, 17.3; Sheet D |
 | 5 | Block E-I: Boas 3.6, 3.7, 3.9, 3.10; E11, E12 |
 | 6 | Block E-II: Boas 3.11, 3.12; skip-test item 1, D2, E2, E3 |
 | 7 | Block E-III: normal-mode pairs, matrix exponential, commutators; E13 to E16, E7 |
 | 8 | Block F: D3; E4 |
 | 9 | Block G: Stewart 9.2; E8, E9 |
-| 10 | E10; the optional extension; the cheat sheet; the gate questions |
+| 10 | Sheet D, exercise 7 (old E10); the optional extension; the cheat sheet; the gate questions |
 | 11 to 14 | Spare: redo whatever the skip-test or the exercises exposed |
 
 ## Progress
@@ -248,26 +249,23 @@ Each session is about 2 hours. After every session, tick the boxes below.
 
 ## Derive from scratch (book closed)
 
-D5 moved to Sheet C (exercise 5).
+D4 moved to Sheet D (exercise 3). D5 moved to Sheet C (exercise 5).
 
 - **D1.** The total time derivative of $f(q,\dot q,t)$ and why $\frac{\partial\dot q}{\partial q}=0$ in the partial-derivative sense.
 - **D2.** The spectral theorem for a real symmetric $2\times2$ matrix (eigenvalues real, eigenvectors orthogonal).
 - **D3.** $\mathbf L=\mathbf R\times M\mathbf V+\sum_i\mathbf r_i'\times m\mathbf v_i'$ (the centre-of-mass split of angular momentum).
-- **D4.** The solution of the damped oscillator by the ansatz $e^{\lambda t}$.
 
 ## Bare-minimum exercises (with expected results)
 
-E5 moved to Sheet C (exercise 1).
+E5 moved to Sheet C (exercise 1). E6 and E10 moved to Sheet D (exercises 4 and 7).
 
 - **E1. Partial derivatives.** For $f(q,\dot q,t)=\frac12m\dot q^2-\frac12kq^2+\alpha t\,q$ compute $\frac{df}{dt}$ along $q=A\cos\omega t$ both by chain rule and directly; they agree.
 - **E2. Symmetric matrix.** $`\begin{pmatrix}2&-1\\-1&2\end{pmatrix}`$ has eigenvalues $1$ and $3$ with eigenvectors $\frac1{\sqrt2}(1,1)$ and $\frac1{\sqrt2}(1,-1)$.
 - **E3. Quadratic-form pair.** Diagonalize the pair $T=\frac12(\dot x_1^2+\dot x_2^2)$, $V=\frac12(2x_1^2-2x_1x_2+2x_2^2)$; frequencies $\omega^2=1,3$.
 - **E4. Index notation.** Prove $\nabla\times(\nabla\times\mathbf F)=\nabla(\nabla\cdot\mathbf F)-\nabla^2\mathbf F$ with $\epsilon_{ijk}$.
-- **E6. Oscillator.** For $\gamma=0.1\omega$ find the decay time $1/\gamma$ and the damped frequency $\omega\sqrt{1-(\gamma/\omega)^2}$.
 - **E7. Matrix exponential.** Compute $e^{\epsilon A}$ for $`A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}`$ and show it is the rotation by angle $\epsilon$ ($\cos\epsilon$, $\sin\epsilon$ entries).
 - **E8. Euler versus leapfrog.** Integrate the harmonic oscillator ($\omega=1$, $x_0=1$) for 100 periods with $\Delta t=0.05$. Forward Euler's energy grows without bound (by a factor $1+\Delta t^2$ per step); leapfrog's energy oscillates within $O(\Delta t^2)$ of the initial value and does not drift.
 - **E9. Convergence.** Halve $\Delta t$ and verify RK4's global error falls by $2^4$ and leapfrog's by $2^2$.
-- **E10. Pendulum phase portrait.** Plot $(\theta,\dot\theta)$ curves for several energies; identify the separatrix at $E=2mg\ell$ (relative to the bottom) and the librating and rotating regions.
 
 **Block E extension (linear algebra)**
 
