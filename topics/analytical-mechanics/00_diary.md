@@ -144,3 +144,29 @@ Skipped 14-12: too tired.
 - Finish Stewart 17.1 (the three cases of the auxiliary equation), then Stewart 17.3 (springs: simple, damped, forced).
 - E6 from the main file (decay time and damped frequency for $`\gamma=0.1\omega`$); D4 is optional.
 - Ask for the Block D exercise sheet when I'm ready.
+
+## 21-12-2026 (Monday)
+
+**Complex calculus review (side track)**
+
+- Watched a video on the complex logarithm and got the picture of why Cauchy's theorem fails for $`1/z`$. The loop integral $`\oint dz/z=2\pi i`$ is the change of the antiderivative $`\mathrm{Log}\,z`$ around the loop, because $`\arg z`$ grows by $`2\pi`$ per lap. The function integrated is $`1/z`$ and $`\mathrm{Log}\,z`$ is its antiderivative; the loop encloses the puncture at $`0`$.
+- Same story as exact differentials: $`\oint f\,dz=0`$ for every closed loop exactly when $`f`$ has a single-valued antiderivative. The form $`(-y\,dx+x\,dy)/(x^2+y^2)`$ (the differential of the angle) passes the closedness test but is not exact on the punctured plane.
+- In a Laurent series every term with $`n\neq-1`$ has a single-valued antiderivative, so only $`c_{-1}`$ survives: $`\oint f\,dz=2\pi i\,c_{-1}`$. That is the residue theorem.
+- This is the step I skipped in Klauber's propagator derivation (contour integral over the energy variable, closing the contour and picking up the residue). To go back to it.
+- Caught a slip on the lecturer's board in the video: he wrote $`\mathrm{Log}(z)`$ where the integrand should be $`1/z`$.
+
+## 22-12-2026 (Tuesday, session ran past 1 AM)
+
+**Module 01, Block D: the oscillator**
+
+- Finished Stewart 17.1 (the three cases of the auxiliary equation). Did my own examples first instead of reading the book, and the knowledge is still there.
+- Started Stewart 17.3 (springs: simple, damped, forced), only the beginning so far, no pen and paper yet.
+- Oscillators appear everywhere because near any stable equilibrium the potential is a parabola (the Taylor expansion of Block B). In several variables the matrix of second derivatives gives the frequencies (Module 06), and in field theory a free field is a collection of oscillators.
+
+**Guide**
+
+- Block D sheet written (`exercises/01_block_d_check_exercises.md`, 7 exercises). D4, E6 and E10 moved from the main file to the sheet.
+
+**Next**
+
+- Finish 17.3 with pen and paper, then Sheet D exercises 4 and 5. Exercises 1 and 2 are quick checks, 3 and 6 are optional, 7 comes later with Goldstein 3.3.
