@@ -170,3 +170,20 @@ Skipped 14-12: too tired.
 **Next**
 
 - Finish 17.3 with pen and paper, then Sheet D exercises 4 and 5. Exercises 1 and 2 are quick checks, 3 and 6 are optional, 7 comes later with Goldstein 3.3.
+
+## 24-12-2026 (Thursday, session ran past 2 AM)
+
+**Module 01, Block D: the oscillator**
+
+- Finished Stewart 17.3 (springs: simple, damped, forced), started on 23-12 in the afternoon. Worked some examples by hand.
+- Checked the guide before starting the exercises. Stewart 17.4 (series solutions) is not in the guide, so I skipped it. Q factor and resonance in full is Goldstein 6.5 (Module 06). Phase portraits come with Goldstein 3.3 and only matter for Sheet D exercise 7. None of them is needed for exercises 4 and 5.
+- Taylor expansion and stable equilibrium are not in 17.3. The link is from Block B: near a stable equilibrium the potential is a parabola, $`V\approx V(x_0)+\tfrac12 V''(x_0)(x-x_0)^2`$, a spring with $`k=V''(x_0)`$. It comes back in Module 06 (small oscillations).
+
+**Exercises (Sheet D)**
+
+- Exercise 1 done and checked: $`\ddot x+\omega^2 x=0`$ with $`x(0)=x_0`$, $`\dot x(0)=0`$. Ansatz $`e^{rt}`$, $`r=\pm i\omega`$, $`x=x_0\cos\omega t`$, and in amplitude-phase form $`A=x_0`$, $`\delta=0`$. Correct.
+- Habit to keep: when a step divides by something (here $`c_2\omega=0\Rightarrow c_2=0`$), write "assuming it is nonzero" next to it. It matters in exercise 5, where the limit $`\omega_d\to0`$ cannot divide by $`\omega_d`$.
+
+**Next**
+
+- Exercise 2 (the underdamped case with the same initial conditions), then 4 and 5. Exercises 3 and 6 are optional, 7 comes later with Goldstein 3.3.
