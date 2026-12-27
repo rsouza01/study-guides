@@ -19,16 +19,16 @@ Self-check for Block D (the linear oscillator: free, damped and forced). Notes, 
 3. (Optional, old D4.) Derive the solution by the ansatz $`x=e^{\lambda t}`$. Write the auxiliary equation, solve it, and state the general solution in each of the three cases: $`\gamma>\omega`$ (overdamped), $`\gamma=\omega`$ (critically damped) and $`\gamma<\omega`$ (underdamped). In the repeated-root case, show by substitution that $`t\,e^{-\gamma t}`$ is a second solution.
 
 4. (E6.) Weak damping, with numbers. This is the underdamped solution of exercise 2,
-   ```math
-   x(t)=e^{-\gamma t}\Big[x_0\cos\omega_d t+\tfrac{\gamma}{\omega_d}x_0\sin\omega_d t\Big],\qquad \omega_d=\sqrt{\omega^2-\gamma^2},
-   ```
-   with the damping set to $`\gamma=0.1\,\omega`$. Two numbers describe it:
+
+   $`x(t)=e^{-\gamma t}\Big[x_0\cos\omega_d t+\tfrac{\gamma}{\omega_d}x_0\sin\omega_d t\Big]`$, with $`\omega_d=\sqrt{\omega^2-\gamma^2}`$,
+
+      with the damping set to $`\gamma=0.1\,\omega`$. Two numbers describe it:
    - The amplitude envelope is $`e^{-\gamma t}`$, so $`1/\gamma`$ is the time for the amplitude to fall by a factor of $`e`$. Find it in units of $`1/\omega`$.
    - The oscillation inside the bracket has frequency $`\omega_d`$, not $`\omega`$. Find $`\omega_d`$ as a multiple of $`\omega`$, and the relative shift $`(\omega-\omega_d)/\omega`$ caused by the damping.
 
    Keep $`\gamma`$ and $`\omega`$ symbolic until the last step, then substitute. Judge from the numbers whether "weak damping" is a fair name.
 
-5. Critical damping. Solve $`\ddot x+2\gamma\dot x+\gamma^2x=0`$ with $`x(0)=x_0`$ and $`\dot x(0)=0`$. Then take the limit $`\omega_d\to0`$ of your solution from exercise 2 and compare.
+6. Critical damping. Solve $`\ddot x+2\gamma\dot x+\gamma^2x=0`$ with $`x(0)=x_0`$ and $`\dot x(0)=0`$. Then take the limit $`\omega_d\to0`$ of your solution from exercise 2 and compare.
 
 ## Forced oscillations (Stewart 17.3)
 
