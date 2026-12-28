@@ -82,4 +82,4 @@ RW metric; Friedmann and acceleration equations; $\rho(a)$ for each $w$; redshif
 
 ## Connections to your other guides
 
-Stellar-physics guide Module 19 (populations and observations); galactic-dynamics guide for the structure-formation context.
+Stellar-physics guide Module 19 (populations and observations); galactic-dynamics guide for the structure-formation context. The optional research capstone, [Module 39](../part3-geometric-gr/39_research_capstone_chaplygin_gas_and_five_dimensions.md), builds on the Friedmann equations and the equation-of-state evolution of this module.

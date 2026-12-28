@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- |
 | **I. Special relativity** | [`part1-special-relativity/`](part1-special-relativity/) | Schutz *A First Course in GR*, ch. 1 to 4 | 01 to 09 | written |
 | **II. General relativity, standard approach** | [`part2-general-relativity/`](part2-general-relativity/) | Schutz ch. 5 to 12, Carroll as second voice | 10 to 23 | written |
-| **III. General relativity, modern geometric approach** | [`part3-geometric-gr/`](part3-geometric-gr/) | Schutz *Geometrical Methods*, Wald, Carroll (text and appendices); Baez-Muniain, MTW, Hobson at chapter level | 24 to 38 | written |
+| **III. General relativity, modern geometric approach** | [`part3-geometric-gr/`](part3-geometric-gr/) | Schutz *Geometrical Methods*, Wald, Carroll (text and appendices); Baez-Muniain, MTW, Hobson at chapter level | 24 to 38, plus optional research capstone 39 | written |
 
 ---
 
@@ -59,9 +59,9 @@
 | 22 | [Cosmology](part2-general-relativity/22_cosmology.md) | ch. 12 | 2 |
 | 23 | [Part II gate, projects, bridge to Part III](part2-general-relativity/23_part_ii_gate_and_projects.md) | n/a | 2 |
 
-### Part III: general relativity as geometry (about 25 weeks)
+### Part III: general relativity as geometry (about 25 weeks, plus 4 for the optional Module 39)
 
-The aim of this part is the one you named: *learn what you need to see physics as geometry*. Three hinges: **manifolds, vectors, forms** (24 to 29), **symmetry and connections** (30 to 34), and **action, Hamiltonian and global structure** (35 to 37), closed by a capstone (38).
+The aim of this part is the one you named: *learn what you need to see physics as geometry*. Three hinges: **manifolds, vectors, forms** (24 to 29), **symmetry and connections** (30 to 34), and **action, Hamiltonian and global structure** (35 to 37), closed by a capstone (38) and an optional research capstone (39).
 
 | # | Module | Pinned to | Weeks |
 | --- | --- | --- | --- |
@@ -80,6 +80,7 @@ The aim of this part is the one you named: *learn what you need to see physics a
 | 36 | [Hamiltonian GR: ADM 3+1](part3-geometric-gr/36_hamiltonian_gr_adm_3plus1.md) | Wald §10.2, App. E.2; Carroll App. D | 2 |
 | 37 | [Causal structure, conformal diagrams, singularities (orientation)](part3-geometric-gr/37_causal_structure_conformal_diagrams_singularities.md) | Wald ch. 8 to 9; Carroll §2.7, App. F, H | 2 |
 | 38 | [Capstone: gauge/gravity dictionary, Kaluza-Klein, Part III gate](part3-geometric-gr/38_capstone_gauge_geometry_dictionary_part_iii_gate.md) | Baez-Muniain; your Kaluza-Klein project | 2 |
+| 39 | [Research capstone (optional): can the dark sector be a five-dimensional Chaplygin gas?](part3-geometric-gr/39_research_capstone_chaplygin_gas_and_five_dimensions.md) | Papers by arXiv number (gr-qc/0103004, gr-qc/0202064, astro-ph/0212114, astro-ph/0306004, gr-qc/9805018, gr-qc/0109076); Schutz ch. 12; Carroll §8.4 to 8.5 | 4 |
 
 **Pinning status.** Schutz *Geometrical Methods*, Wald and Carroll are pinned to sections, pages and exercise numbers (see section 3 and 7). Baez-Muniain, MTW and Hobson et al. were not uploaded and are cited at chapter level only; send them (or just the contents and exercise pages) and I will pin them.
 
@@ -90,6 +91,7 @@ The aim of this part is the one you named: *learn what you need to see physics a
 | **Full** | Modules 24 to 38 as written | about 25 weeks |
 | **Geometry core** | 24 (skim), 25, 26, 27, 28, 30, 31, 32, 34, 38 with *bare* exercises only | about 14 weeks |
 | **Gauge-theory route** | 26, 28, 30, 31, 33, 34, 38; skip 35 to 37 until needed | about 12 weeks |
+| **Research capstone (optional)** | Module 39 on top of any path above, after Module 38 (needs Modules 22 and 38 and the Kaluza-Klein reduction) | about 4 weeks |
 
 ## 3. Sources, editions and page offsets
 
@@ -128,6 +130,7 @@ The bare minimum path gives you the tensors, the curvature, the field equations,
 | Modules 15, 16 (Killing vectors, field equations) | Mechanics guide Modules 04 and 19 (Noether) |
 | Modules 17, 18 (waves) | EM guide Modules 10, 11 (Lorenz gauge, wave equation) |
 | Part III (connections, bundles) | Your Tapp-Tu-O'Neill differential-geometry track; Baez-Muniain; the Kaluza-Klein project; the QFT/QCD track |
+| Module 39 (research capstone) | Module 22 (Friedmann equations); Module 38 and your Kaluza-Klein project (the reduction, now with a radion); galactic-dynamics guide (small-scale clustering requirement) |
 
 ## 7. What was checked and what was not
 
@@ -135,4 +138,5 @@ The bare minimum path gives you the tensors, the curvature, the field equations,
 - **Computed and checked:** every numerical or symbolic check-up answer (time dilation, thresholds, redshifts, tidal acceleration, Mercury's $42.98''$, GPS offset, GW power, critical density, Hawking temperature; in Part III the sphere spin connection and curvature, the octant holonomy angle, brackets, Stokes on the disk, group dimensions, $\mathfrak{su}(2)$ brackets) was computed by running it.
 - **My choices, not the book's:** the division of exercises into *bare / core / stretch / skip* is my judgement from reading each exercise's statement; reorder it to taste. The assignment of exercises to modules (for example Schutz *GM* 4.29 to 4.33 to Module 30 and 6.25 to Module 34) is also mine.
 - **Not pinned (books not uploaded):** Baez-Muniain, MTW and Hobson et al. appear at chapter level. Chapter titles come from the publishers' tables of contents; for MTW the chapter numbers 3, 4, 8 to 11, 13 to 15, 20 and 21 are from the published table of contents, and other MTW and Hobson numbers are deliberately omitted.
-- **Never run live:** nothing in Part III needs code, but Modules 32, 34 and 38 end in derivations you will want to check by computer algebra; say if you want a small SymPy helper for the Cartan calculation.
+- **Module 39 (research capstone):** the symbolic claims were checked by computer algebra (the reduction of $R_5$ for the circle ansatz in a two-dimensional example; the warped-product Ricci tensor on a flat FRW base; that the Chaplygin density solves the continuity equation; the Born-Infeld scalar equation of state; that the radiation-like five-dimensional solution is Ricci-flat Kasner), and every number in its check-up answers was computed by running it. The arXiv numbers, titles and journal references of the Kamenshchik, Bento, Sandvik, Reis, Overduin-Wesson, Dahia-Romero, Jackiw and DESI papers were checked against their arXiv or publisher listings. The two Bilić-Tupper-Viollier numbers were seen only as citations in other papers. Cited from memory and **not** checked: Ma and Bertschinger, the Cassini measurement of $\gamma$, and Wesson's book. The Sandvik et al. bound on $\alpha$ is deliberately not quoted (only the 99.999% exclusion from their abstract); read the paper. The requirements checklist and the verdict that this is likely to close only with an extra ingredient are my judgement, not a result.
+- **Never run live:** nothing in Modules 24 to 38 needs code, but Modules 32, 34 and 38 end in derivations you will want to check by computer algebra; say if you want a small SymPy helper for the Cartan calculation.
