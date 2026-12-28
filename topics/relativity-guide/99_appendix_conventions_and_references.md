@@ -53,3 +53,26 @@
 | Signature | mostly plus in the SR sections | $(-,+,+,+)$ (MTW conventions); $(+,-,-,-)$ only in the spinor chapter | $(-,+,+,+)$ |
 | Riemann sign | check the book (§6.8) | MTW convention (eq. 3.2.3) | MTW convention |
 | Derivative notation in this guide | $\partial_\mu$, $\nabla_\mu$ | same | same |
+
+## 7. Reference list for Module 39 (research capstone)
+
+Checked against the arXiv or publisher listing:
+
+- A. Yu. Kamenshchik, U. Moschella and V. Pasquier, "An alternative to quintessence", Phys. Lett. B 511 (2001) 265, arXiv:gr-qc/0103004.
+- M. C. Bento, O. Bertolami and A. A. Sen, "Generalized Chaplygin gas, accelerated expansion and dark-energy-matter unification", Phys. Rev. D 66 (2002) 043507, arXiv:gr-qc/0202064.
+- H. B. Sandvik, M. Tegmark, M. Zaldarriaga and I. Waga, "The end of unified dark matter?", Phys. Rev. D 69 (2004) 123524, arXiv:astro-ph/0212114.
+- R. R. R. Reis, I. Waga, M. O. Calvão and S. E. Jorás, "Entropy perturbations in quartessence Chaplygin models", Phys. Rev. D 68 (2003) 061302, arXiv:astro-ph/0306004.
+- R. Jackiw, "A particle field theorist's lectures on supersymmetric, non-Abelian fluid mechanics and d-branes", arXiv:physics/0010042 (also Springer, 2002).
+- J. M. Overduin and P. S. Wesson, "Kaluza-Klein gravity", Phys. Rep. 283 (1997) 303, arXiv:gr-qc/9805018.
+- F. Dahia and C. Romero, "The embedding of the spacetime in five dimensions: an extension of Campbell-Magaard theorem", arXiv:gr-qc/0109076; and "The embedding of the spacetime in five-dimensional spaces with arbitrary non-degenerate Ricci tensor", J. Math. Phys. 43 (2002) 3097, arXiv:gr-qc/0111058.
+- DESI Collaboration, "DESI DR2 Results II: Measurements of baryon acoustic oscillations and cosmological constraints", Phys. Rev. D 112 (2025), arXiv:2503.14738.
+
+Seen only as citations in other papers (check the titles before relying on them):
+
+- N. Bilić, G. B. Tupper and R. D. Viollier, "Unification of dark matter and dark energy: the inhomogeneous Chaplygin gas", Phys. Lett. B 535 (2002) 17, arXiv:astro-ph/0111325; and arXiv:astro-ph/0207423 by the same authors.
+
+Cited from memory (not checked):
+
+- C.-P. Ma and E. Bertschinger, "Cosmological perturbation theory in the synchronous and conformal Newtonian gauges", Astrophys. J. 455 (1995) 7, arXiv:astro-ph/9506072.
+- P. S. Wesson, *Space-Time-Matter: Modern Kaluza-Klein Theory*, World Scientific (1999).
+- B. Bertotti, L. Iess and P. Tortora, the Cassini test of general relativity (the measurement of the PPN parameter $\gamma$), Nature 425 (2003) 374.

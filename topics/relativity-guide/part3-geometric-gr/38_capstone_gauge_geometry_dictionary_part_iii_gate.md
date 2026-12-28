@@ -148,3 +148,5 @@ The dictionary table; KK ansatz and reduced action; the eight gate derivations i
 ## Connections to your other guides
 
 Kaluza-Klein project; QFT/QCD track; differential-geometry (Tapp-Tu-O'Neill) track; the Part II gate in Module 23.
+
+Optional next step: [Module 39](39_research_capstone_chaplygin_gas_and_five_dimensions.md), a research capstone that reuses your Kaluza-Klein reduction (with a radion) to test whether the dark sector could be a five-dimensional Chaplygin gas.
