@@ -187,3 +187,23 @@ Skipped 14-12: too tired.
 **Next**
 
 - Exercise 2 (the underdamped case with the same initial conditions), then 4 and 5. Exercises 3 and 6 are optional, 7 comes later with Goldstein 3.3.
+
+## 27-12-2026 (Sunday night, session ran past 1 AM on 28-12)
+
+**Module 01, Block D: the oscillator (Sheet D)**
+
+- Exercise 2 done (underdamped, $`x(0)=x_0`$, $`\dot x(0)=0`$): $`x(t)=e^{-\gamma t}\big[x_0\cos\omega_d t+\tfrac{\gamma}{\omega_d}x_0\sin\omega_d t\big]`$, $`\omega_d=\sqrt{\omega^2-\gamma^2}`$. Both initial conditions and the decay checked. First attempt had two slips: the exponent came out $`e^{+\gamma t}`$ although I had found $`\alpha=-\gamma`$, and the derivative of $`e^{\alpha t}`$ was written with an extra $`t`$. Fix: sanity-check the shape of the answer first (a damped oscillator must decay).
+- Exercise 4 done: for $`\gamma=0.1\,\omega`$, $`1/\gamma=10/\omega`$, $`\omega_d=\omega\sqrt{1-\varepsilon^2}\approx0.995\,\omega`$, relative shift $`1-\sqrt{1-\varepsilon^2}\approx5\times10^{-3}\approx\varepsilon^2/2`$ (with $`\varepsilon=\gamma/\omega`$). First attempt misread $`0.1`$ as $`0.01`$.
+- Technique to keep: write $`\gamma=\varepsilon\omega`$ and factor $`\omega^2`$ out of the root. Square root of a negative: $`\sqrt{\gamma^2-\omega^2}=i\sqrt{\omega^2-\gamma^2}`$.
+- Insight: the decay rate is first order in $`\varepsilon`$ ($`\gamma/\omega=\varepsilon`$), while the frequency shift is second order ($`\varepsilon^2/2`$), because $`\gamma`$ enters $`\omega_d`$ only as $`\gamma^2`$.
+- Habits: reread the statement's numbers, use a separate letter for each quantity ($`\varepsilon`$ for the ratio, not $`\alpha`$), and write $`\gamma`$ and $`\omega`$ more clearly (the $`\gamma`$ looks like an $`r`$, the $`\omega`$ like a 2).
+
+**Guide**
+
+- The exercise 4 statement was too short, so I asked for more context. Linked the GitHub connector and Claude opened a pull request on the study-guides repo (PR 1). A fenced `math` block inside a list item did not render; inline math did, so I fixed it by hand.
+
+**Next**
+
+- Exercise 5 (critical damping, and the limit $`\omega_d\to0`$ of exercise 2). Take the limit, do not divide by $`\omega_d`$.
+- Optional: 3 and 6. Exercise 7 waits for Goldstein 3.3.
+- Tomorrow: back to EM and Fourier.
