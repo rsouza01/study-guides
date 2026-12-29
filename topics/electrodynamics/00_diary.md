@@ -334,3 +334,31 @@
 
 ### Next
 - Tomorrow is an AM day. Item (b) only if there is time, then back to the Must exercises on Thursday or Friday.
+
+## 2026-12-28 (Monday, session ran past 1 AM on 29-12): EM Module 02, Session 3 (Riley 13.5)
+
+### Done
+- Back to EM after about two weeks on analytical mechanics. Many days on other topics, so the transform rules need a quick review.
+- Riley 13.1 item (b): tried it and left it unfinished. A lot of math and I could not remember where I was. Parked, to restart from scratch some other day, preferably after Exercises 5 and 9.
+- Riley 13.5 (transform of φ'' − K²φ = f(x) and show the solution): wrote the setup (transform both sides with e^{−ikx}/√(2π)) and started piece A, the integral of e^{−ikx} φ'' dx, by parts.
+- Stopped at about 1:40 AM.
+
+### Insights
+- Transforming an equation means transforming both sides. Same idea as f' + a f = δ(t).
+- Dummy variables: in the forward transform x is the integration variable and the transform variable is free. In the inverse, the roles swap. Use k for the transform variable from the start and capital K for the constant, so there is nothing to rename.
+- Piece B (the −K²φ term) is not integrated by parts: it is just the definition of φ̃(k), with the 1/√(2π) in front. φ is the unknown, so it cannot be integrated anyway.
+- Only piece A needs integration by parts, to move the derivatives off φ. Each round moves one derivative.
+- With u = e^{−ikx}, du = −ik e^{−ikx} dx. The exponential stays in du. Missing it also lost a sign, and the leftover integral of φ' e^{−ikx} is not simply φ, so a second integration by parts is needed.
+- Slips to watch when tired: K² turned into K, and φ dropped from the integral in B.
+
+### Doubts
+- Boundary terms: what must φ and φ' do at ±∞ for the transform to exist and for those terms to vanish?
+
+### Still open
+- Riley 13.5: finish A (two integrations by parts), get the algebraic equation for φ̃(k), invert, and compare with the target, including the minus sign and the k² + K² in the denominator.
+- Riley 13.1 item (b).
+- Exercises 5 (Gaussian) and 9 (Yukawa and Coulomb), all Must. Should: Riley 13.3, 13.7, 12.5. Could: Riley 12.1.
+- POC to-do list, mechanism view first.
+
+### Next
+- Redo A with the corrected du, decide about the boundary terms, then solve for φ̃ and invert.
