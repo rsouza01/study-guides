@@ -362,3 +362,37 @@
 
 ### Next
 - Redo A with the corrected du, decide about the boundary terms, then solve for φ̃ and invert.
+
+## 2026-12-29 (Tuesday, session ran past 1 AM on 30-12): EM Module 02, Session 3 (Riley 13.5 and Exercise 5 done)
+
+### Done
+- Riley 13.5 done: transformed φ'' − K²φ = f(x), solved for φ̃(k) and inverted. The result matches the formula in the statement, including the minus sign.
+  - Piece A (the φ'' term): two integrations by parts. The corrected du keeps the exponential: du = −ik e^{−ikx} dx.
+  - Piece B (the −K²φ term) is not integrated by parts: it is just the definition of φ̃.
+  - Result of the transform: f̃(k) = −(k² + K²) φ̃(k).
+- Exercise 5 (Gaussian) done, all required parts.
+  - (a) Completing the square in the exponent, the k² piece comes out as a constant factor, and what is left is a shifted Gaussian integral.
+  - (b) Convolution theorem stated. In the symmetric convention (1/√(2π) in both directions) the constant is √(2π): h̃ = √(2π) f̃ g̃.
+  - (c) Widths with the general a, matched independently with the reference. Product of the widths is fixed.
+- Opened a pull request on the study-guides repo (PR 3) with explicit statements for Exercises 5 and 9.
+- Riley 13.1 item (b) is still parked.
+
+### Insights
+- Boundary terms in the by-parts: |e^{−ikx}| = 1 at both ends for real k, so the exponential never helps. What makes the boundary terms vanish is the assumption that φ, φ' and φ'' each have a transform, so they decay at ±∞. Write the assumption down explicitly.
+- "Normalizable" in QM (square-integrable) is not the same condition as Riley's (absolutely integrable). Use "has a transform" on paper.
+- Completing the square: add and subtract the same number inside, and the k² (with the factor in front) is the constant that leaves behind. Check by expanding the perfect square again. The imaginary shift of the variable is justified by a contour argument (complex analysis guide).
+- The factor 1/(k² + K²) is the static version of a QFT propagator 1/(p² − m²). In QCD the same structure turns into the Yukawa force of a massive particle. I followed Klauber's derivations mechanically before. Now I want to understand them.
+- Width of a Gaussian: match the exponent to e^{−x²/(2σ²)}. The first attempt had set a = 1 by mistake, and general a fixed it.
+
+### Doubts
+- Convolution still feels like a mathematical curiosity, and the Exercise 5 statement did not help (it did not say that part (a) is itself the transform). Decision: park it until I see a use. The expected payoff is Green functions (Module 05) and Exercise 9.
+- Lesson on method: exercise statements should say explicitly what each quantity is and what the answer looks like. Preference saved with Claude.
+
+### Still open
+- Exercise 9 (Yukawa and Coulomb transforms): next Must item.
+- Riley 13.1 item (b) (parked).
+- Should: Riley 13.3, 13.7, 12.5. Could: Riley 12.1. Optional extension: the Green function of −d²/dx² + m².
+- Review PR 3 on GitHub. Problem-set table still to move out of the module file.
+
+### Next
+- Exercise 9 with a rested head.
